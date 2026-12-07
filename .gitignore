@@ -41,3 +41,6 @@ htmlcov/
 *.key
 wallet.json
 cdp_api_key.json
+
+# Linked git worktrees relocated inside the repository
+/worktrees/
